@@ -1,0 +1,20 @@
+# 构建产物（PyInstaller）
+build/
+dist/
+*.spec.bak
+
+# 运行时依赖（ffmpeg 请自行放入，见 README）
+bin/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 系统 / 编辑器
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
